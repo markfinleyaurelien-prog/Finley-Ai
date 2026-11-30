@@ -1,0 +1,211 @@
+
+/* FINLEY AI - DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 25px 15px;
+    background: #101a2b;
+    border-bottom: 1px solid #1e3555;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #00bfff;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #9baec8;
+    font-size: 14px;
+}
+
+/* MAIN */
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ASSISTANT */
+
+.assistant {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    padding: 25px;
+    background: #101a2b;
+    border: 1px solid #1e3555;
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(0, 191, 255, 0.08);
+}
+
+/* AI ICON */
+
+.ai-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0077ff, #00d4ff);
+    box-shadow: 0 0 35px rgba(0, 191, 255, 0.4);
+}
+
+.ai-icon span {
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+}
+
+/* TEXT */
+
+.assistant h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+#status {
+    color: #9baec8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* CONVERSATION */
+
+.conversation {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.message {
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+    background: #17263c;
+    border: 1px solid #263d5e;
+}
+
+.message h3 {
+    font-size: 14px;
+    color: #00bfff;
+    margin-bottom: 8px;
+}
+
+.message p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #dce7f5;
+    overflow-wrap: anywhere;
+}
+
+/* MICROPHONE BUTTON */
+
+#micButton {
+    width: 85px;
+    height: 85px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0077ff, #00cfff);
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(0, 191, 255, 0.3);
+    transition: 0.3s;
+}
+
+#micButton:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px rgba(0, 191, 255, 0.6);
+}
+
+#micButton:active {
+    transform: scale(0.95);
+}
+
+/* MICROPHONE STATUS */
+
+#micStatus {
+    margin-top: 15px;
+    color: #9baec8;
+    font-size: 14px;
+}
+
+/* STOP BUTTON */
+
+#stopButton {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: 1px solid #314968;
+    border-radius: 25px;
+    background: #17263c;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#stopButton:hover {
+    background: #263d5e;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #101a2b;
+    border-top: 1px solid #1e3555;
+    color: #71849f;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .assistant {
+        padding: 20px 15px;
+    }
+
+    .ai-icon {
+        width: 85px;
+        height: 85px;
+    }
+
+    #micButton {
+        width: 75px;
+        height: 75px;
+    }
+
+}
